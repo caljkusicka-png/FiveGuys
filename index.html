@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173c38">
+  <title>Moja Maslina - posvoji svoju maslinu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#" data-view="pocetna" aria-label="Moja Maslina početna">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M15.8 27V12" stroke="currentColor" stroke-width="1.7"/><ellipse cx="10" cy="10" rx="7" ry="3" transform="rotate(-28 10 10)" fill="#b9bd76"/><ellipse cx="22" cy="8" rx="7" ry="3" transform="rotate(27 22 8)" fill="#91a05d"/><ellipse cx="20" cy="17" rx="6.5" ry="2.8" transform="rotate(22 20 17)" fill="#74864a"/><circle cx="9" cy="17" r="2" fill="#d6b86b"/></svg>
+        </span>
+        <span>Moja Maslina</span>
+      </a>
+      <nav class="nav" aria-label="Glavna navigacija">
+        <a href="#stabla" data-view="pocetna">Masline</a>
+        <a href="#kako" data-view="pocetna">Kako radi</a>
+        <a href="#" data-view="moje">Moja sezona</a>
+        <button class="wallet-btn" id="walletBtn" type="button"><span class="wallet-dot"></span><span>Poveži novčanik</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="pocetna" class="view">
+    <section class="hero">
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-overlay"></div>
+      <div class="wrap hero-in">
+        <p class="eyebrow">Hrvatski maslinici · berba 2027.</p>
+        <h1>Masline iz<br>hrvatskih maslinika</h1>
+        <p class="hero-lead">Upoznaj stabla i obiteljske OPG-ove iz različitih hrvatskih regija. Odaberi lokaciju, sortu i stablo te prati sezonu od cvatnje do berbe.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#stabla">Pogledaj masline</a>
+          <a class="btn btn-white" href="#kako">Kako funkcionira</a>
+        </div>
+      </div>
+      <a class="hero-photo-credit" href="https://commons.wikimedia.org/wiki/File:Bidni_olives.jpg" target="_blank" rel="noopener">Bidni masline · PolluxWorld · CC BY-SA 4.0 ↗</a>
+    </section>
+
+    <section class="steps-strip">
+      <div class="wrap steps-strip-in">
+        <div data-reveal><strong>01</strong><span>Odaberi stablo</span></div>
+        <div data-reveal><strong>02</strong><span>Potvrdi uplatu u MetaMasku</span></div>
+        <div data-reveal><strong>03</strong><span>Prati potvrdu i tijek sezone</span></div>
+      </div>
+    </section>
+
+    <section id="stabla" class="catalog section">
+      <div class="wrap">
+        <header class="catalog-head" data-reveal>
+          <div>
+            <p class="eyebrow olive">Ponuda za sezonu 2027.</p>
+            <h2>Pronađi svoj maslinik</h2>
+            <p class="catalog-lead">Odaberi regiju i pregledaj stabla, sorte i priče obiteljskih maslinika.</p>
+          </div>
+        </header>
+
+        <div class="catalog-tools" data-reveal>
+          <label>Lokacija
+            <select id="fRegion"><option value="">Sve lokacije</option></select>
+          </label>
+          <label>Sezona
+            <select id="fSeason"><option value="2027">2027</option><option value="2028">2028</option></select>
+          </label>
+          <div class="network" id="networkStatus"><span><i></i> <b id="networkLabel">Čeka novčanik</b></span><small>Sepolia testnet</small></div>
+        </div>
+
+        <div class="selection-note" data-reveal><strong>Napomena o urodu</strong> Procjena ulja računa se okvirno prema 0,14 L/kg maslina; stvarni urod i količina ulja mogu odstupati i nisu zajamčeni.</div>
+        <div id="cartSummary" class="cart-summary" hidden></div>
+        <div id="grid" class="grid"></div>
+      </div>
+    </section>
+
+    <section class="benefits section">
+      <div class="wrap">
+        <p class="eyebrow olive" data-reveal>VIŠE OD BOCE ULJA</p>
+        <h2 data-reveal>UPOZNAJ SVOJU MASLINU</h2>
+        <p class="catalog-lead" data-reveal>Odaberi stablo, prati njegovu sezonu i upoznaj ljude i kraj iz kojeg dolazi.</p>
+        <div class="benefits-grid">
+          <article class="benefit-card" data-reveal>
+            <h3>MASLINE BEZ PRSKANJA</h3>
+            <p>Stabla se njeguju bez prskanja, uz pažljivu rezidbu i redovito praćenje njihova zdravlja kroz sezonu. Tako plodovi sazrijevaju prirodno, a svako stablo dobiva brigu koja mu treba.</p>
+          </article>
+          <article class="benefit-card" data-reveal>
+            <h3>ULJE IZ URODA</h3>
+            <p>U ponudu je uključeno ulje dobiveno od uroda odabranog stabla. Količina ovisi o stvarnom urodu i nije unaprijed zajamčena.</p>
+          </article>
+          <article class="benefit-card" data-reveal>
+            <h3>PRATI SEZONU</h3>
+            <p>Prati sezonski dnevnik i novosti o odabranom stablu, od cvatnje do berbe.</p>
+          </article>
+          <article class="benefit-card" data-reveal>
+            <h3>POSJETI MASLINIK</h3>
+            <p>Dogovori posjet masliniku i upoznaj kraj u kojem tvoje stablo raste.</p>
+          </article>
+          <article class="benefit-card" data-reveal>
+            <h3>SUDJELUJ U BERBI</h3>
+            <p>Odaberi sudjelovanje u berbi i ostvari 10% popusta na cijenu odabranih stabala.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kako" class="how section">
+      <div class="wrap">
+        <p class="eyebrow olive" data-reveal>Jednostavan postupak</p>
+        <h2 data-reveal>OD ODABIRA DO POTVRDE</h2>
+        <div class="how-grid">
+          <article class="how-step" data-reveal>
+            <span class="how-step-number">01</span>
+            <p class="how-step-label">Pregled ponude</p>
+            <h3>Odaberi stablo</h3>
+            <p>Filtriraj po regiji, usporedi sorte i pregledaj fotografije, lokaciju i podatke o stablu.</p>
+          </article>
+          <article class="how-step" data-reveal>
+            <span class="how-step-number">02</span>
+            <p class="how-step-label">MetaMask</p>
+            <h3>Potvrdi uplatu</h3>
+            <p>Prije potvrde provjeri primatelja i iznos. Probna uplata iznosi 0,001 testnog ETH-a po stablu na Sepoliji; testni ETH nema novčanu vrijednost.</p>
+          </article>
+          <article class="how-step" data-reveal>
+            <span class="how-step-number">03</span>
+            <p class="how-step-label">Moja sezona</p>
+            <h3>Prati tijek sezone</h3>
+            <p>Nakon potvrđene transakcije zapis rezervacije i sezonski dnevnik prikazat će se u odjeljku „Moja sezona”.</p>
+          </article>
+        </div>
+        <div class="contract-bar" data-reveal>
+          <div><strong>Iznos:</strong> 0,001 testnog ETH-a po stablu · bez novčane vrijednosti.</div>
+          <div>Primatelj: <code>0x9C66…772b</code> · Sepolia</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <main id="moje" class="view" hidden>
+    <section class="mine-section section">
+      <div class="wrap">
+        <p class="eyebrow olive">Tvoj privatni dnevnik</p>
+        <h2>Moja sezona</h2>
+        <div id="mineList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <span>Moja Maslina · hrvatski maslinici</span>
+      <div class="footer-contact" aria-label="Kontakt i lokacija ureda">
+        <strong>Kontaktni podaci (primjer)</strong>
+        <span>mojamaslina@gmail.com</span>
+        <span>Radno vrijeme: pon–pet, 9–16 h</span>
+        <strong>Lokacija ureda</strong>
+        <span>Mažuranićevo šetalište 4, Split</span>
+      </div>
+      <span class="footer-status">Transakcija se provjerava na Sepoliji.</span>
+    </div>
+  </footer>
+
+  <dialog id="treeModal" class="modal"><div id="modalBody"></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
