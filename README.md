@@ -15,6 +15,10 @@ Sezonsko posvajanje zamišljeno je kao NFT povezan sa stablom i sezonom. Demo pr
 - [Loom video – demonstracija aplikacije](https://www.loom.com/share/d83c687aac68486cbe031009b2af8b5f)
 - [PowerPoint prezentacija – FiveGuys](https://docs.google.com/presentation/d/1xhvfVXayvshg5MNEUl9QRLUyAaZz3Ds7/edit?usp=drive_link&ouid=106966245286928238575&rtpof=true&sd=true)
 - [Izvorni kod projekta](./)
+## Alati
+Canva - prezentacija
+Visual Studio Code, Claude Code for VS Code, Live Server, ChatGPT - aplikacija
+
 
 ## Tim FiveGuys
 
